@@ -1,0 +1,30 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Build output
+dist/
+build/
+.next/
+
+# Docker volumes
+infra/postgres_data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+intelligence/venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
